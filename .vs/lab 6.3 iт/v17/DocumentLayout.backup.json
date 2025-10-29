@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1110F13-B501-48A9-A26D-A7D5C26197F7}|lab 6.3 i\u0442\\lab 6.3 i\u0442.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C1110F13-B501-48A9-A26D-A7D5C26197F7}|lab 6.3 i\u0442\\lab 6.3 i\u0442.vcxproj|solutionrelative:lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6BD32A-B40E-AFE7-87AB-216C980FE61F}|UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.vcxproj|C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8D6BD32A-B40E-AFE7-87AB-216C980FE61F}|UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.vcxproj|solutionrelative:UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab 6.3 i\u0442.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp",
+              "RelativeDocumentMoniker": "lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp",
+              "RelativeToolTip": "lab 6.3 i\u0442\\lab 6.3 i\u0442.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T19:09:08.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest6.3 \u0456\u0442.cpp",
+              "DocumentMoniker": "C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp",
+              "RelativeDocumentMoniker": "UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp",
+              "ToolTip": "C:\\Users\\Emilia_2\\source\\repos\\lab 6.3 i\u0442\\UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp",
+              "RelativeToolTip": "UnitTest6.3 \u0456\u0442\\UnitTest6.3 \u0456\u0442.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-28T19:12:05.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
